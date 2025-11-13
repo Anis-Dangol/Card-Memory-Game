@@ -4,22 +4,10 @@ import { WinMessage } from "./components/WinMessage";
 import { useGameLogic } from "./hooks/useGameLogic";
 
 const cardValues = [
-  "🍎",
-  "🍌",
-  "🍇",
-  "🍊",
-  "🍓",
-  "🥝",
-  "🍑",
-  "🍒",
-  "🍎",
-  "🍌",
-  "🍇",
-  "🍊",
-  "🍓",
-  "🥝",
-  "🍑",
-  "🍒",
+  "🍎","🍌","🍇","🍊","🍓","🥝","🍑","🍒","🍉","🍍",
+  "🥥","🍐","🍋","🍈","🍏",
+  "🍎","🍌","🍇","🍊","🍓","🥝","🍑","🍒","🍉","🍍",
+  "🥥","🍐","🍋","🍈","🍏",
 ];
 
 function App() {
